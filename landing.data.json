@@ -1,0 +1,151 @@
+{
+  "project": {
+    "name": "Luiz Moyses Pix",
+    "displayName": "Moyses Advogados",
+    "conversionAction": "WhatsApp",
+    "slug": "luiz-moyses-golpe-pix",
+    "sourceTemplate": "Template 1",
+    "sourceVersion": "1.2.0"
+  },
+  "seo": {
+    "title": "Advogado para Golpe do Pix em Belo Horizonte | Moyses Advogados",
+    "description": "Caiu em golpe do Pix ou fraude bancária e o banco negou a devolução? Orientação jurídica individualizada e sigilosa com a Moyses Advogados, em BH.",
+    "socialImage": "/images/og-moyses-golpe-pix.jpg",
+    "socialImageAlt": "Logo da Moyses Advogados e a frase Golpe do Pix e fraudes bancárias sobre a foto de um celular com o Pix aberto"
+  },
+  "professional": {
+    "name": "Dr. Luiz Moyses",
+    "officeName": "Moyses Advogados",
+    "oab": "",
+    "area": "Golpes, fraudes bancárias e Direito do Consumidor",
+    "city": "Belo Horizonte/MG",
+    "biography": "A Moyses Advogados oferece acompanhamento jurídico voltado à análise de fraudes financeiras e à defesa dos direitos dos consumidores. Nosso trabalho considera as circunstâncias do golpe, os documentos disponíveis e as possíveis responsabilidades das instituições envolvidas."
+  },
+  "contact": {
+    "whatsapp": "5531986062753",
+    "whatsappMessage": "Olá! Vim pelo site da Moyses Advogados e gostaria de falar sobre um golpe que sofri.",
+    "email": "contato@moysesadvogados.com.br",
+    "linkedin": ""
+  },
+  "location": {
+    "city": "Belo Horizonte/MG",
+    "regions": "Belo Horizonte e região",
+    "address": "Av. Miguel Perrela, 140 - Sala 4 - Castelo",
+    "addressLocality": "Belo Horizonte",
+    "addressRegion": "MG",
+    "postalCode": "31330-290",
+    "hours": "",
+    "mapsQuery": "Av. Miguel Perrela, 140, Castelo, Belo Horizonte - MG, 31330-290"
+  },
+  "theme": {
+    "primary": "#DA9F64",
+    "secondary": "#092436",
+    "style": "Institucional — identidade Moyses Advogados (marinho, dourado e branco)"
+  },
+  "hero": {
+    "kicker": "Golpe do Pix e fraudes bancárias",
+    "title": "Caiu em um golpe do Pix e perdeu dinheiro?",
+    "subtitle": "Existem caminhos jurídicos para buscar a restituição dos valores.",
+    "description": "Se você foi vítima de uma fraude bancária, realizou transferências para golpistas ou identificou movimentações indevidas na sua conta, saiba que a responsabilidade da instituição financeira pode ser analisada.",
+    "highlight": "Mesmo que o banco tenha negado a devolução do dinheiro.",
+    "cta": "Falar sobre o golpe que sofri",
+    "ctaMessage": "Olá! Vim pelo site da Moyses Advogados e quero falar sobre o golpe que sofri.",
+    "note": "Atendimento jurídico individualizado e sigiloso."
+  },
+  "audience": "Pessoas que perderam dinheiro em golpes do Pix e fraudes bancárias, inclusive após negativa de devolução pelo banco",
+  "scams": {
+    "title": "Você passou por alguma dessas situações?",
+    "note": "As circunstâncias da fraude e a atuação da instituição financeira podem ser relevantes para a análise dos seus direitos.",
+    "cta": "Falar com um advogado",
+    "ctaMessage": "Olá! Vim pelo site da Moyses Advogados e gostaria de falar com um advogado sobre um golpe.",
+    "items": [
+      { "title": "Golpe da falsa central bancária", "description": "Recebeu uma ligação ou mensagem de alguém se passando por funcionário do banco e acabou realizando transferências?" },
+      { "title": "Golpe do falso investimento", "description": "Investiu dinheiro em uma plataforma que prometia rendimentos e depois não conseguiu retirar seus valores?" },
+      { "title": "Golpe do falso intermediário", "description": "Realizou um pagamento na compra de um veículo ou produto e descobriu que estava negociando com um golpista?" },
+      { "title": "Golpe da falsa renda extra", "description": "Foi convencido a realizar depósitos para receber comissões, cumprir tarefas ou liberar supostos ganhos?" },
+      { "title": "Golpe do falso empréstimo", "description": "Pagou taxas antecipadas para conseguir um empréstimo que nunca foi liberado ou identificou um empréstimo fraudulento em seu nome?" },
+      { "title": "Pix e transações não reconhecidas", "description": "Identificou transferências, pagamentos ou movimentações bancárias que não autorizou?" }
+    ]
+  },
+  "refund": {
+    "title": "O banco negou a devolução do seu dinheiro?",
+    "paragraphs": [
+      "A negativa da instituição financeira não significa, necessariamente, que todas as possibilidades de buscar a restituição dos valores foram encerradas.",
+      "Dependendo das circunstâncias do golpe, podem ser analisadas possíveis falhas nos mecanismos de segurança e prevenção de fraudes."
+    ],
+    "listTitle": "O que pode ser avaliado juridicamente?",
+    "items": [
+      "Transferências incompatíveis com seu perfil bancário.",
+      "Movimentações suspeitas ou não autorizadas.",
+      "Possíveis falhas na segurança da instituição financeira.",
+      "Providências adotadas pelo banco após a comunicação da fraude.",
+      "Possibilidade de restituição dos valores perdidos.",
+      "Eventuais danos decorrentes da fraude."
+    ],
+    "note": "Cada situação exige uma análise individualizada dos fatos, documentos e responsabilidades envolvidas.",
+    "cta": "Falar sobre meu prejuízo",
+    "ctaMessage": "Olá! Vim pelo site da Moyses Advogados. O banco negou a devolução e quero falar sobre meu prejuízo."
+  },
+  "steps": {
+    "title": "Sofreu um golpe recentemente? Saiba quais providências tomar.",
+    "intro": "O tempo é um fator relevante na tentativa de recuperar valores transferidos em uma fraude.",
+    "cta": "Atendimento jurídico sobre fraudes",
+    "ctaMessage": "Olá! Vim pelo site da Moyses Advogados e preciso de atendimento jurídico sobre uma fraude.",
+    "items": [
+      { "title": "Comunique imediatamente ao banco", "description": "Informe o ocorrido pelos canais oficiais da instituição e solicite a análise da transação, inclusive pelo Mecanismo Especial de Devolução (MED), quando aplicável." },
+      { "title": "Preserve as provas", "description": "Guarde comprovantes de transferências, conversas, mensagens, protocolos bancários e demais registros relacionados ao golpe." },
+      { "title": "Registre um boletim de ocorrência", "description": "Formalize o ocorrido e reúna as informações necessárias para documentar a fraude." },
+      { "title": "Conheça os caminhos jurídicos", "description": "A orientação jurídica permite avaliar as responsabilidades envolvidas e as medidas aplicáveis ao seu caso." }
+    ]
+  },
+  "about": {
+    "title": "Orientação jurídica para quem sofreu prejuízos financeiros em golpes e fraudes bancárias.",
+    "differentials": [
+      { "title": "Análise individualizada", "description": "Cada fraude possui características que precisam ser avaliadas separadamente." },
+      { "title": "Atuação jurídica", "description": "Avaliação das possibilidades judiciais e extrajudiciais aplicáveis ao caso." },
+      { "title": "Sigilo profissional", "description": "Respeito à privacidade e às informações financeiras de cada cliente." }
+    ],
+    "photoAlt": "Dr. Luiz Moyses, advogado responsável pela Moyses Advogados, de terno escuro e gravata dourada em sala de reunião",
+    "cta": "Falar com nossa equipe jurídica",
+    "ctaMessage": "Olá! Vim pelo site da Moyses Advogados e gostaria de falar com a equipe jurídica."
+  },
+  "faq": {
+    "title": "Saiba mais sobre seus direitos após sofrer um golpe do Pix.",
+    "items": [
+      { "question": "É possível recuperar o dinheiro perdido em um golpe do Pix?", "answer": "Dependendo das circunstâncias da fraude, existem medidas administrativas e jurídicas que podem ser avaliadas para buscar a restituição dos valores." },
+      { "question": "Fiz o Pix voluntariamente porque fui enganado. Ainda posso buscar meus direitos?", "answer": "Sim. A realização da transferência pela própria vítima não impede a análise das circunstâncias da fraude e de eventuais responsabilidades." },
+      { "question": "O banco recusou meu pedido de devolução. O que posso fazer?", "answer": "A negativa bancária pode ser analisada juntamente com os documentos, protocolos e demais informações relacionadas ao golpe." },
+      { "question": "O que é o MED?", "answer": "É um mecanismo do sistema Pix que permite solicitar a devolução de valores em determinadas situações de fraude. A devolução não é garantida." },
+      { "question": "Quais documentos preciso apresentar?", "answer": "Comprovantes das transferências, conversas com os golpistas, extratos bancários, boletim de ocorrência e protocolos de atendimento, se disponíveis." },
+      { "question": "Posso buscar orientação mesmo que o golpe tenha acontecido há algum tempo?", "answer": "Sim. A viabilidade das medidas jurídicas depende das circunstâncias e dos prazos aplicáveis ao caso." }
+    ]
+  },
+  "closing": {
+    "title": "O golpe aconteceu. O prejuízo financeiro não precisa ser tratado sem orientação.",
+    "description": "Conheça as possibilidades jurídicas relacionadas à fraude que você sofreu e entenda quais medidas podem ser avaliadas no seu caso.",
+    "cta": "Falar sobre o golpe que sofri",
+    "ctaMessage": "Olá! Vim pelo site da Moyses Advogados e quero falar sobre o golpe que sofri.",
+    "note": "Atendimento individualizado e sigiloso."
+  },
+  "footer": {
+    "tagline": "Golpes, fraudes bancárias e Direito do Consumidor.",
+    "note": "Conteúdo informativo. A possibilidade de restituição ou reparação depende da análise individualizada de cada caso."
+  },
+  "services": [
+    { "title": "Golpe do Pix", "description": "Análise de transferências feitas a golpistas e da possibilidade de restituição." },
+    { "title": "Fraudes bancárias", "description": "Movimentações não reconhecidas, empréstimos fraudulentos e falhas de segurança." },
+    { "title": "Direito do Consumidor", "description": "Responsabilidade das instituições financeiras perante o consumidor." }
+  ],
+  "assets": "Logo (PNG transparente), foto do Dr. Luiz Moyses e quatro fotos de apoio enviadas pela equipe em 30/11/2026. Originais em materiais-cliente/.",
+  "approval": {
+    "responsible": "Responsável a definir",
+    "approved": false
+  },
+  "pending": [
+    "Texto da Política de Privacidade",
+    "Incluir a linha Sitemap da landing page no robots.txt do site principal",
+    "Horário de atendimento (opcional)",
+    "Confirmar autorização de uso das fotos de banco de imagens",
+    "Aprovação final do conteúdo pelo cliente"
+  ]
+}
